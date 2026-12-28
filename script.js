@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
   
   // Data do Casamento: 30 de Janeiro de 2027 às 10:30
-const targetDate = new Date("January 30, 2027 00:00:00").getTime();
+const targetDate = new Date("January 30, 2027 10:30:00").getTime();
 
 function updateCountdown() {
   const now = new Date().getTime();
